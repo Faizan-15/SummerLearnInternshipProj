@@ -1,3 +1,4 @@
+// Fetches all the products
 function fetchproducts() {
     const xhttp = new XMLHttpRequest();
     linkproducts = `https://oracleapex.com/ords/faizan05/hr/faizanpro/`;
@@ -25,6 +26,8 @@ function fetchproducts() {
         }
     }
 }
+
+// For displaying down the product in the cart
 function show() {
     const productId = event.target.id;
     const xhttp = new XMLHttpRequest();
