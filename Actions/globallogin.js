@@ -155,6 +155,9 @@ function shippercheck(){
 }
 
 // Supplier's Page Functions defined below
+
+
+//New Supplier Adding Function
 function supplierinsert() {
     const xhttp = new XMLHttpRequest();
     linksupinsert=`https://oracleapex.com/ords/faizan05/hr/faizansup/`;
@@ -204,6 +207,8 @@ function suppliercheck(){
         }
     };
 }
+
+// Setting up more functions where possible features of updation and deletion will also be added for Suppliers...
 
 // Employee's Page Functions defined below
 
