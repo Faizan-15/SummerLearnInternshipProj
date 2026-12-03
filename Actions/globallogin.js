@@ -210,6 +210,18 @@ function suppliercheck(){
 
 // Setting up more functions where possible features of updation and deletion will also be added for Suppliers...
 
+function supplierupdate() {
+    const xhttp = new XMLHttpRequest();
+    linksupupdate =`https://oracleapex.com/ords/faizan05/hr/faizansupupdate/`;
+    xhttp.onload = function() {
+        document.getElementById("supupdatesuccesscheck").innerHTML = this.responseText;
+    }
+    xhttp.open("POST", linksupupdate, true);
+    xhttp.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
+    // let stringssupindata = ;
+    // Defined and started...
+}
+
 // Employee's Page Functions defined below
 
 
