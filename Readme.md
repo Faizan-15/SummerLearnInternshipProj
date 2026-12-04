@@ -74,3 +74,10 @@ SummerLearnInternshipProj/
     ├── OIPPP.jpg
     └── OIPPPP.jpg
 ```
+
+# How to Run
+## Command to execute without CORS Policy issues...
+Python necessarily be pre-installed for below command.
+```
+python3 -m http.server [Port Number You prefer but should like not be already occupied earlier]
+```
