@@ -218,8 +218,17 @@ function supplierupdate() {
     }
     xhttp.open("POST", linksupupdate, true);
     xhttp.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
-    // let stringssupindata = ;
-    // Defined and started...
+    let stringssupupdatedata = "supplierid=" + document.getElementById("i10").value + "&suppliername=" + document.getElementById("i11").value + "&contactname=" + document.getElementById("i12").value + "&address=" + document.getElementById("i13").value + "&city=" + document.getElementById("i14").value + "&postalcode=" + document.getElementById("i15").value + "&country=" + document.getElementById("i16").value + "&phone=" + document.getElementById("i17").value + "&username=" + global_username;
+    console.log(stringssupupdatedata);
+    console.log(document.getElementById("i10").value);
+    console.log(document.getElementById("i11").value);
+    console.log(document.getElementById("i12").value);
+    console.log(document.getElementById("i13").value);
+    console.log(document.getElementById("i14").value);
+    console.log(document.getElementById("i15").value);
+    console.log(document.getElementById("i16").value);
+    console.log(document.getElementById("i17").value);
+    xhttp.send(stringssupupdatedata);
 }
 
 // Employee's Page Functions defined below
