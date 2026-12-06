@@ -207,6 +207,7 @@ function suppliercheck(){
         }
     };
 }
+// Function of deletion is being defined...
 
 // Setting up more functions where possible features of updation and deletion will also be added for Suppliers...
 
