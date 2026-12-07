@@ -207,7 +207,22 @@ function suppliercheck(){
         }
     };
 }
-// Function of deletion is being defined...
+
+// Partial Functions of deletion with confirmation message has been written...
+
+function supplierdeleteconfirmation() {
+    if (confirm("Are you sure you want to delete this supplier?")) {
+        deletesupplier();
+    } else {
+        // User clicked "Cancel", do nothing
+    }
+}
+
+function deletesupplier() {
+    const xhttp = new XMLHttpRequest();
+    // linksupdelete = `https://oracleapex.com/ords/faizan05/hr/faizansuppliers/${document.getElementById("i18").value}`;
+
+}
 
 // Setting up more functions where possible features of updation and deletion will also be added for Suppliers...
 
@@ -288,8 +303,8 @@ function employeecheck(){
 //Employee Deletion Function
 function deleteemployee(){
     const xhttp = new XMLHttpRequest();
-    linkdelete = `https://oracleapex.com/ords/faizan05/hr/faizanemployee/${document.getElementById("i14").value}`;
-    console.log(linkdelete);
+    linkempdelete = `https://oracleapex.com/ords/faizan05/hr/faizanemployee/${document.getElementById("i14").value}`;
+    console.log(linkempdelete);
     xhttp.onload = function() {
         if (this.status ===200){
             console.log(this.responseText);
@@ -300,7 +315,7 @@ function deleteemployee(){
         }
 
     }
-    xhttp.open("POST", linkdelete, true);
+    xhttp.open("POST", linkempdelete, true);
     xhttp.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
     xhttp.send();
 }
