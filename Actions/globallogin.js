@@ -220,8 +220,20 @@ function supplierdeleteconfirmation() {
 
 function deletesupplier() {
     const xhttp = new XMLHttpRequest();
-    // linksupdelete = `https://oracleapex.com/ords/faizan05/hr/faizansuppliers/${document.getElementById("i18").value}`;
-
+    linksupdelete = `https://oracleapex.com/ords/faizan05/hr/faizansuppliers/${document.getElementById("i18").value}`;
+    console.log(linksupdelete);
+    xhttp.onload = function() {
+        if (this.status === 200) {
+            console.log(this.responseText);
+            document.getElementById("supdeletesuccesscheck").innerHTML = this.responseText;
+        } else {
+            document.getElementById("supdeletesuccesscheck").innerHTML = this.responseText;
+            // Handle error
+        }
+    }
+    xhttp.open("POST", linksupdelete, true);
+    xhttp.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
+    xhttp.send();
 }
 
 // Setting up more functions where possible features of updation and deletion will also be added for Suppliers...
@@ -319,6 +331,7 @@ function deleteemployee(){
     xhttp.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
     xhttp.send();
 }
+
 //Confirmation for Deletion as it is somehow critical data updation.
 function employeedeleteconfirmation(){
     if (confirm("Are you sure you want to delete this employee?")) {
