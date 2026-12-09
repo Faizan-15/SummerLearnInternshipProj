@@ -208,8 +208,7 @@ function suppliercheck(){
     };
 }
 
-// Partial Functions of deletion with confirmation message has been written...
-
+//Confirmation for Deletion as it is somehow critical data updation.
 function supplierdeleteconfirmation() {
     if (confirm("Are you sure you want to delete this supplier?")) {
         deletesupplier();
@@ -218,6 +217,7 @@ function supplierdeleteconfirmation() {
     }
 }
 
+//Supplier Deletion Function
 function deletesupplier() {
     const xhttp = new XMLHttpRequest();
     linksupdelete = `https://oracleapex.com/ords/faizan05/hr/faizansuppliers/${document.getElementById("i18").value}`;
@@ -237,7 +237,7 @@ function deletesupplier() {
 }
 
 // Setting up more functions where possible features of updation and deletion will also be added for Suppliers...
-
+// Supplier Updation Function
 function supplierupdate() {
     const xhttp = new XMLHttpRequest();
     linksupupdate =`https://oracleapex.com/ords/faizan05/hr/faizansupupdate/`;
@@ -260,7 +260,6 @@ function supplierupdate() {
 }
 
 // Employee's Page Functions defined below
-
 
 function myfunction(){
     alert("New Employee Added Successfully!");
