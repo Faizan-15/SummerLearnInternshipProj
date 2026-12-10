@@ -154,6 +154,15 @@ function shippercheck(){
 
 }
 
+// Shipper Updation Function
+function shipperupdate() {
+    const xhttp = new XMLHttpRequest();
+    linkshipupdate= ``;
+    xhttp.onload = function() {
+        document.getElementById("shipupdatesuccesscheck").innerHTML = this.responseText;
+    }
+}
+
 // Supplier's Page Functions defined below
 
 
@@ -236,7 +245,6 @@ function deletesupplier() {
     xhttp.send();
 }
 
-// Setting up more functions where possible features of updation and deletion will also be added for Suppliers...
 // Supplier Updation Function
 function supplierupdate() {
     const xhttp = new XMLHttpRequest();
